@@ -207,7 +207,7 @@ is built on.
 
 ## Licence
 
-MIT. Weather data © Open-Meteo (CC BY 4.0), derived from ECMWF ERA5.
+MIT, see [LICENSE](LICENSE). Weather data © Open-Meteo (CC BY 4.0), derived from ECMWF ERA5.
 Boundaries from france-geojson, derived from IGN open data.
 
 ---
