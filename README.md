@@ -19,6 +19,10 @@ On macOS you can skip the terminal entirely: double-click **`start.command`**.
 
 ## What it shows
 
+![The 1976 drought next to a wet year and a mixed one](images/drought-1976.png)
+
+*Drawn from the climate table in this repo, which covers 1961 to 1990.*
+
 Pick a season window and a year. The map shades every département by its
 growing-season **water balance** — rainfall minus reference evapotranspiration —
 against **that département's own 1961–1990 normal**. Pick a département and you
@@ -205,3 +209,10 @@ is built on.
 
 MIT. Weather data © Open-Meteo (CC BY 4.0), derived from ECMWF ERA5.
 Boundaries from france-geojson, derived from IGN open data.
+
+---
+
+<p align="center">
+  👨‍💻 <b>Created by Deepak Prajapati</b><br>
+  <a href="https://deepak420-grandmaster.github.io/Deepak_Prajapati_portfolio.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/deepak-prajapati-695963204">LinkedIn</a> · <a href="https://github.com/Deepak420-GrandMaster">GitHub</a>
+</p>
